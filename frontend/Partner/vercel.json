@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> b71398c1d2988fa3a2b1fdd4f8dc468025a9d389

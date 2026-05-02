@@ -1,0 +1,61 @@
+'Log files:
+C:\Users\Avi\OneDrive\Desktop\projects\Major project\frontend\client\UsersAviAppDataLocalnpm-cache\_logs\2026-04-27T10_00_09_140Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: react-leaflet@3.2.5
+Found: react@19.2.4
+node_modules/react
+  peerOptional react@"^18.0.0 || ^19.0.0" from framer-motion@12.34.0
+  node_modules/framer-motion
+    framer-motion@"^12.34.0" from the root project
+  peer react@"^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" from lucide-react@0.563.0
+  node_modules/lucide-react
+    lucide-react@"^0.563.0" from the root project
+  peer react@"^19.2.4" from react-dom@19.2.4
+  node_modules/react-dom
+    peerOptional react-dom@"^18.0.0 || ^19.0.0" from framer-motion@12.34.0
+    node_modules/framer-motion
+      framer-motion@"^12.34.0" from the root project
+    peerOptional react-dom@">=18" from react-router@7.13.0
+    node_modules/react-router
+      react-router@"7.13.0" from react-router-dom@7.13.0
+      node_modules/react-router-dom
+        react-router-dom@"^7.13.0" from the root project
+    peer react-dom@">=18" from react-router-dom@7.13.0
+    node_modules/react-router-dom
+      react-router-dom@"^7.13.0" from the root project
+    peer react-dom@">= 15.0.0" from react-type-animation@3.2.0
+    node_modules/react-type-animation
+      react-type-animation@"^3.2.0" from the root project
+    react-dom@"^19.2.0" from the root project
+  peer react@"*" from react-icons@5.5.0
+  node_modules/react-icons
+    react-icons@"^5.5.0" from the root project
+  peer react@">=18" from react-router@7.13.0
+  node_modules/react-router
+    react-router@"7.13.0" from react-router-dom@7.13.0
+    node_modules/react-router-dom
+      react-router-dom@"^7.13.0" from the root project
+  peer react@">=18" from react-router-dom@7.13.0
+  node_modules/react-router-dom
+    react-router-dom@"^7.13.0" from the root project
+  peer react@">= 15.0.0" from react-type-animation@3.2.0
+  node_modules/react-type-animation
+    react-type-animation@"^3.2.0" from the root project
+  react@"^19.2.0" from the root project
+
+Could not resolve dependency:
+peer react@"^17.0.1" from react-leaflet@3.2.5
+node_modules/react-leaflet
+  react-leaflet@"^3.2.5" from the root project
+
+Conflicting peer dependency: react@17.0.2
+node_modules/react
+  peer react@"^17.0.1" from react-leaflet@3.2.5
+  node_modules/react-leaflet
+    react-leaflet@"^3.2.5" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.
